@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Hide Tweets",
+    "version": "1.0",
+    "description": "Automatically hides shitposting or ragebait tweets using AI.",
+    "permissions": ["activeTab", "storage", "scripting"],
+    "content_scripts": [
+      {
+        "matches": ["*://twitter.com/*", "*://x.com/*"],
+        "js": ["utils.js", "data/slops.js", "content.js"],
+        "run_at": "document_end"
+      }
+    ],
+  "web_accessible_resources": [
+    {
+      "resources": ["dog.png", "images/dog.png", "dog.jpg", "images/dog.jpg"],
+      "matches": ["*://twitter.com/*", "*://x.com/*"]
+    }
+  ]
+  }
+  
