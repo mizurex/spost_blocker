@@ -1,4 +1,4 @@
-// Your list of blocked keywords
+//list of blocked keywords 
 const blockedKeywords = [
   "ratio",
   "npc",
